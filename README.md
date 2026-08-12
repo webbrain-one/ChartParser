@@ -1,3 +1,5 @@
+
+
 <div align="left">   
 
 ## Efficient extraction of experimental data from line charts using advanced machine learning techniques
@@ -37,7 +39,7 @@
 │ ├─models
 │ │ ├─Chartparser.py    # Setup and Configuration of model
 │ │ ├─DANet.py    # Attention module
-│ │ ├─commom.py   # calculation module
+│ │ ├─common.py   # calculation module
 │ ├─utils
 │ │ ├─augmentations.py    # data augumentation
 │ │ ├─autoanchor.py   # auto anchor(k-means)
@@ -170,4 +172,4 @@ If you find our paper and code useful for your research, please consider giving 
   year={2025},
   organization={Wiley Online Library}
 }
-
+```
